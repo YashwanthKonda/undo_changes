@@ -1,5 +1,5 @@
 class f1{
     public static void mian(String[] args) {
-        System.out.println("Add f1 main");
+        System.out.println("Update f1 main");
     }
 }
